@@ -1,8 +1,12 @@
 # Polysyllogism
 
-Chain analysis engine for multi-agent architectures. Treats every agentic pipeline as a formal inference chain, finds the missing premises, and fixes them.
+**When one AI agent hands work to the next, things can go missing. This finds the gap and fixes it.**
+
+Each agent's answer is the next one's starting point, so a team of agents works like one long chain of reasoning. If an agent has to guess, the chain has a gap. Polysyllogism finds those gaps, matches each one to one of [14 named failure patterns](#anti-patterns-quick-reference), and corrects the code.
 
 ## What It Does
+
+Chain analysis engine for multi-agent architectures. Treats every agentic pipeline as a formal inference chain, finds the missing premises, and fixes them.
 
 Polysyllogism analyzes multi-agent systems by decomposing them into chains of syllogisms. Where one agent's output feeds another agent's input, it checks whether the downstream agent has everything it needs to reason correctly. Gaps between agents -- missing state fields, insufficient prompt context, mismatched event hooks -- are classified against a catalog of 14 named anti-patterns and then fixed directly in the codebase.
 
